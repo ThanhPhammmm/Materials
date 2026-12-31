@@ -1,7 +1,5 @@
 # Exclude CCNA
 2.Linux Embedded/4.CCNA/
 
-# Exclude temporary files
-*.tmp
-*.log
-Thumbs.db
+# Exclude large ARM PDF
+1.ARM Cortex/The Definitive Guide to ARM® Cortex®-M3 and Cortex®-M4 Processors, Third Edition - PDF Room.pdf
